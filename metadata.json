@@ -1,0 +1,6 @@
+{
+  "name": "ClearPlay",
+  "description": "Midnight cinema video player with real-time GPU upscaling, honest hardware telemetry, smart series detection, and local-first privacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

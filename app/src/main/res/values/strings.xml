@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClearPlay</string>
+    <string name="app_tagline">Every video, sharper.</string>
+    <string name="tap_to_skip">Tap anywhere to skip</string>
+    <string name="upscale_target_caption">Real-time GPU upscale target</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_get_started">Check My Device</string>
+    <string name="onboarding_enter_library">Open Library</string>
+
+    <string name="onboarding_page1_title">Plays everything</string>
+    <string name="onboarding_page1_subtitle">Local video and audio files plus open network streams — MKV, MP4, HEVC, AV1, VP9, FLAC, ASS/SRT and more. Free, private, no ads, no DRM streaming apps.</string>
+    <string name="onboarding_page2_title">Make it sharper</string>
+    <string name="onboarding_page2_subtitle">Real-time GPU sharpening and edge-adaptive upscaling toward 1440p or 4K. Always honest: upscaling enhances clarity without claiming native 4K detail.</string>
+    <string name="onboarding_page2_split_original">Original 720p</string>
+    <string name="onboarding_page2_split_enhanced">Upscaled from 1280×720</string>
+    <string name="onboarding_page2_drag_hint">Drag divider to compare</string>
+    <string name="onboarding_page3_title">Made for movies</string>
+    <string name="onboarding_page3_subtitle">True-black OLED cinema interface, smooth refresh-rate matching, ambient glow, dual subtitles, and local-only Sync Watch — nothing ever leaves your phone.</string>
+
+    <string name="feature_chip_framerate">Smooth 24p motion</string>
+    <string name="feature_chip_ambilight">Ambient glow</string>
+    <string name="feature_chip_dualsubs">Dual subtitles</string>
+    <string name="feature_chip_privacy">100% private</string>
+    <string name="feature_chip_syncwatch">Offline Sync Watch</string>
+    <string name="feature_chip_hdr">Honest HDR</string>
+
+    <!-- Capability Check -->
+    <string name="capability_title">Your Device Capabilities</string>
+    <string name="capability_subtitle">Inspected directly from this device\'s hardware codecs, display panel, and GPU.</string>
+    <string name="capability_scanning">Inspecting hardware decoders and display…</string>
+    <string name="capability_display_section">Display &amp; Panel</string>
+    <string name="capability_gpu_section">Graphics Processor</string>
+    <string name="capability_decoders_section">Hardware Video Decoders</string>
+    <string name="capability_hdr_supported">Supported</string>
+    <string name="capability_hdr_not_supported">Not supported on this device</string>
+    <string name="capability_hw_accelerated">Hardware</string>
+    <string name="capability_sw_only">Software only</string>
+    <string name="capability_unavailable">Unavailable</string>
+    <string name="capability_what_enhance_cant_do">What Enhance can\'t do</string>
+    <string name="capability_rerun">Re-check hardware</string>
+
+    <!-- What Enhance Can't Do -->
+    <string name="honest_limits_title">What Enhance Can\'t Do</string>
+    <string name="honest_limits_intro">ClearPlay is built on honest engineering. GPU upscaling improves edge crispness, reduces banding, and lifts low-resolution video — but it respects physics:</string>
+    <string name="honest_limit_1_title">Cannot invent real 4K detail</string>
+    <string name="honest_limit_1_body">Upscaling a 720p video makes lines and textures cleaner, never native 4K. ClearPlay always labels output as \"Upscaled from…\".</string>
+    <string name="honest_limit_2_title">Cannot fix heavy source blur or compression loss</string>
+    <string name="honest_limit_2_body">Out-of-focus footage or severely compressed bitrate blocks cannot be magically reconstructed.</string>
+    <string name="honest_limit_3_title">Cannot add extra frames (no frame interpolation)</string>
+    <string name="honest_limit_3_body">ClearPlay preserves natural cinema cadence and uses display refresh-rate matching instead of artificial motion smoothing.</string>
+    <string name="honest_limit_4_title">Cannot play DRM-protected streaming apps</string>
+    <string name="honest_limit_4_body">ClearPlay is for your local video files, home network storage, and open stream URLs only.</string>
+    <string name="action_got_it">Got it</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_videos">Videos</string>
+    <string name="tab_series">Series</string>
+    <string name="tab_audio">Audio</string>
+    <string name="tab_streams">Streams</string>
+    <string name="tab_playlists">Playlists</string>
+
+    <!-- Library Filters & Actions -->
+    <string name="filter_all">All</string>
+    <string name="filter_folders">Folders</string>
+    <string name="filter_recent">Recent</string>
+    <string name="filter_favorites">Favourites</string>
+    <string name="filter_continue">Continue</string>
+
+    <string name="search_placeholder">Search videos, folders, series…</string>
+    <string name="search_clear">Clear search</string>
+    <string name="action_open_file">Open file</string>
+    <string name="action_add_folder">Add folder</string>
+    <string name="action_sort">Sort</string>
+    <string name="action_grid_view">Switch to grid view</string>
+    <string name="action_list_view">Switch to list view</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_refresh">Refresh library</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share">Share</string>
+    <string name="action_info">File info</string>
+    <string name="action_favorite">Favourite</string>
+    <string name="action_add_to_playlist">Add to playlist</string>
+    <string name="action_play">Play</string>
+    <string name="action_undo">Undo</string>
+
+    <!-- Sort Options -->
+    <string name="sort_date">Date added</string>
+    <string name="sort_name">Title (A–Z)</string>
+    <string name="sort_duration">Duration</string>
+    <string name="sort_size">File size</string>
+    <string name="sort_resolution">Resolution</string>
+    <string name="sort_ascending">Ascending</string>
+    <string name="sort_descending">Descending</string>
+
+    <!-- Permission Why Card -->
+    <string name="permission_why_title">Access your local media library</string>
+    <string name="permission_why_body">ClearPlay scans your device locally to build thumbnails, folders, and series lists. Nothing is uploaded, tracked, or shared — ever.</string>
+    <string name="permission_allow_button">Allow Media Access</string>
+    <string name="permission_use_picker_button">Pick a folder or file instead</string>
+    <string name="permission_denied_title">Media access was declined</string>
+    <string name="permission_denied_body">You can still browse any folder or open videos using the Android file picker, or enable media access in system Settings.</string>
+    <string name="permission_open_settings">Open Settings</string>
+
+    <!-- Empty States -->
+    <string name="empty_videos_title">Your cinema library is ready</string>
+    <string name="empty_videos_body">No local videos found yet. Add a folder from internal storage, SD card, or USB drive, or open any video file directly.</string>
+    <string name="empty_search_title">No matching media</string>
+    <string name="empty_search_body">Try a different title, folder name, or codec keyword.</string>
+    <string name="empty_series_title">No series detected yet</string>
+    <string name="empty_series_body">Name episodes like Show.S01E02.mkv, 1x02, or Episode 3 and ClearPlay automatically groups them by series and season.</string>
+    <string name="empty_audio_title">No local audio tracks found</string>
+    <string name="empty_audio_body">MP3, FLAC, AAC, OPUS, OGG, and WAV files on your device will appear here.</string>
+    <string name="empty_playlists_title">No playlists yet</string>
+    <string name="empty_playlists_body">Create a playlist to queue movies, episodes, or music sessions locally.</string>
+    <string name="empty_streams_title">No saved network streams</string>
+    <string name="empty_streams_body">Paste any open HTTP, HTTPS, HLS (.m3u8), DASH (.mpd), or RTSP link. DRM-protected streaming services are not supported.</string>
+
+    <!-- Streams -->
+    <string name="stream_url_hint">https://example.com/stream.m3u8</string>
+    <string name="stream_title_hint">Optional title</string>
+    <string name="stream_paste_clipboard">Paste</string>
+    <string name="stream_save">Save stream</string>
+    <string name="stream_drm_notice">Open streams only — ClearPlay does not decrypt DRM-protected streaming services.</string>
+
+    <!-- Playlists -->
+    <string name="playlist_create">New playlist</string>
+    <string name="playlist_name_hint">Playlist name</string>
+    <string name="playlist_delete_confirm">Playlist removed</string>
+    <string name="playlist_item_added">Added to %1$s</string>
+
+    <!-- Series -->
+    <string name="series_season_label">Season %1$d</string>
+    <string name="series_episode_code">S%1$02dE%2$02d</string>
+    <string name="series_episodes_count">%1$d episodes</string>
+    <string name="series_seasons_count">%1$d seasons</string>
+    <string name="series_continue_watching">Continue watching</string>
+
+    <!-- File Info Sheet -->
+    <string name="file_info_title">Media Inspector</string>
+    <string name="file_info_resolution">Resolution</string>
+    <string name="file_info_duration">Duration</string>
+    <string name="file_info_size">File size</string>
+    <string name="file_info_codec">Video codec</string>
+    <string name="file_info_fps">Frame rate</string>
+    <string name="file_info_bitrate">Bitrate</string>
+    <string name="file_info_audio">Audio</string>
+    <string name="file_info_folder">Folder</string>
+    <string name="file_info_upscale_note">Honest display note</string>
+    <string name="file_info_badge_enhanced">Enhanced</string>
+    <string name="file_info_badge_hdr">HDR</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_cinema">Cinema Black</string>
+    <string name="settings_theme_daylight">Daylight</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_opening_animation">Opening animation</string>
+    <string name="settings_opening_animation_desc">Play the 3-second sharpening intro on cold launch (1 s warm)</string>
+    <string name="settings_replay_opening">Replay opening</string>
+    <string name="settings_reduce_motion">Reduce motion</string>
+    <string name="settings_reduce_motion_desc">Minimize spring transitions and skip animated sweeps</string>
+    <string name="settings_about_device">About device &amp; capabilities</string>
+    <string name="settings_storage_cache">Thumbnail cache</string>
+    <string name="settings_clear_cache">Clear cache</string>
+    <string name="settings_cache_cleared">Thumbnail cache cleared</string>
+    <string name="settings_replay_onboarding">Show onboarding again</string>
+    <string name="settings_privacy_note">100% local &amp; free. No ads, no analytics, no tracking, no accounts.</string>
+
+    <!-- Phase 2 Player Core -->
+    <string name="player_engine_hardware">Engine: Hardware</string>
+    <string name="player_engine_compatibility">Engine: Compatibility</string>
+    <string name="player_play">Play</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_previous">Previous</string>
+    <string name="player_next">Next</string>
+    <string name="player_rewind_10">Rewind 10 seconds</string>
+    <string name="player_forward_10">Forward 10 seconds</string>
+    <string name="player_lock">Lock controls</string>
+    <string name="player_unlock">Unlock controls</string>
+    <string name="player_locked_hint">Controls locked • Tap to unlock</string>
+    <string name="player_speed">Speed</string>
+    <string name="player_aspect">Aspect</string>
+    <string name="player_rotate">Rotate</string>
+    <string name="player_pip">Picture-in-Picture</string>
+    <string name="player_subtitles">Subtitles</string>
+    <string name="player_audio_tracks">Audio</string>
+    <string name="player_chapters">Chapters</string>
+    <string name="player_more">More</string>
+    <string name="player_loop_off">Loop: Off</string>
+    <string name="player_loop_one">Loop: One</string>
+    <string name="player_loop_all">Loop: All</string>
+    <string name="player_ab_repeat">A–B Repeat</string>
+    <string name="player_ab_set_a">Set A</string>
+    <string name="player_ab_set_b">Set B</string>
+    <string name="player_ab_clear">Clear A–B</string>
+    <string name="player_frame_prev">-1 frame</string>
+    <string name="player_frame_next">+1 frame</string>
+    <string name="player_sleep_timer">Sleep timer</string>
+    <string name="player_sleep_off">Off</string>
+    <string name="player_sleep_end_of_video">End of video</string>
+    <string name="player_background_audio">Background audio</string>
+    <string name="player_background_audio_on">Background audio active</string>
+    <string name="player_2x_boost">2× Speed</string>
+    <string name="player_reset_zoom">Reset zoom</string>
+    <string name="player_resumed_from">Resumed at %1$s</string>
+    <string name="player_start_over">Start over</string>
+    <string name="player_brightness">Brightness</string>
+    <string name="player_volume">Volume</string>
+    <string name="player_subtitles_off">Off</string>
+    <string name="player_subtitles_load_external">Load external subtitle (.srt / .ass / .vtt)</string>
+    <string name="player_subtitles_delay">Subtitle delay</string>
+    <string name="player_subtitles_size">Text size</string>
+    <string name="player_subtitles_auto_loaded">Auto-loaded sidecar subtitle: %1$s</string>
+    <string name="player_no_embedded_subtitles">No embedded subtitle tracks in this file.</string>
+    <string name="player_no_audio_tracks">No selectable audio tracks found.</string>
+    <string name="player_no_chapters">No embedded chapters — jump by timeline markers:</string>
+    <string name="player_codec_error">This file uses a video or audio codec not supported by this device\'s hardware decoder.</string>
+    <string name="player_network_error">Could not connect to this stream URL. Verify it is an open HTTP/HLS/DASH/RTSP link on your network.</string>
+    <string name="player_enhance_phase3_title">Enhance Mode Preference</string>
+    <string name="player_enhance_phase3_note">Your per-video Enhance target is saved locally on your device.</string>
+    <string name="stream_play_now">Play stream</string>
+    <string name="stream_invalid_url">Enter an http://, https://, or rtsp:// URL</string>
+
+    <!-- Phase 3 Enhance Engine -->
+    <string name="enhance_panel_title">ClearPlay Enhance</string>
+    <string name="enhance_mode_off">Off</string>
+    <string name="enhance_mode_auto">Auto</string>
+    <string name="enhance_mode_match_screen">Match screen</string>
+    <string name="enhance_mode_match_external">Match TV</string>
+    <string name="enhance_mode_1440p">Sharp 1440p</string>
+    <string name="enhance_mode_2160p">Ultra 2160p</string>
+    <string name="enhance_mode_anime">Anime / Cartoon</string>
+    <string name="enhance_mode_movie">Movie</string>
+    <string name="enhance_mode_sports">Sports</string>
+    <string name="enhance_mode_screen_rec">Screen recording</string>
+    <string name="enhance_mode_custom">Custom</string>
+
+    <string name="enhance_compare_toggle">Compare</string>
+    <string name="enhance_compare_original">Original</string>
+    <string name="enhance_compare_enhanced">Upscaled</string>
+    <string name="enhance_compare_hint">Drag divider • Original left / Enhanced right</string>
+
+    <string name="enhance_slider_sharpness">Sharpness (CAS)</string>
+    <string name="enhance_slider_edge_boost">Edge refinement (EASU)</string>
+    <string name="enhance_slider_denoise">Denoise</string>
+    <string name="enhance_slider_deband">Deband</string>
+    <string name="enhance_slider_contrast">Contrast</string>
+    <string name="enhance_slider_saturation">Saturation</string>
+    <string name="enhance_slider_brightness">Brightness</string>
+    <string name="enhance_custom_target">Render target</string>
+
+    <string name="enhance_battery_saver">Battery saver mode</string>
+    <string name="enhance_battery_saver_desc">Caps enhancement at 1080p and targets 30 fps power budget</string>
+    <string name="enhance_set_global_default">Set as global default</string>
+    <string name="enhance_global_default_saved">Saved as global Enhance default</string>
+    <string name="enhance_perf_guard_lowered">Enhance lowered to keep playback smooth</string>
+    <string name="enhance_shader_fallback">GPU shader unavailable on this video — using plain hardware scaling</string>
+    <string name="enhance_external_display_detected">External display detected: %1$s (%2$s)</string>
+    <string name="enhance_use_external_target">Match external display</string>
+
+    <string name="stats_for_nerds">Stats for nerds</string>
+    <string name="stats_engine">Engine</string>
+    <string name="stats_decoder">Decoder</string>
+    <string name="stats_codec">Codec</string>
+    <string name="stats_source">Source</string>
+    <string name="stats_enhanced">Enhanced</string>
+    <string name="stats_display">Display</string>
+    <string name="stats_bitrate">Bitrate</string>
+    <string name="stats_dropped">Dropped frames</string>
+    <string name="stats_buffer">Buffer</string>
+    <string name="stats_gpu_effect">GPU shader</string>
+    <string name="stats_thermal_battery">Thermal &amp; Battery</string>
+    <string name="settings_enhance_section">Enhance &amp; Performance</string>
+    <string name="settings_default_enhance">Default Enhance mode</string>
+    <string name="settings_show_live_chip">Show live resolution chip in player</string>
+
+    <!-- Phase 4 Cinema Picture & Sound -->
+    <string name="cinema_picture_title">Cinema Picture</string>
+    <string name="cinema_picture_presets">Picture preset</string>
+    <string name="cinema_picture_warmth">Color temperature (Warmth)</string>
+    <string name="cinema_picture_gamma">Gamma</string>
+    <string name="cinema_picture_deinterlace">Deinterlace</string>
+    <string name="cinema_picture_deinterlace_desc">Smooths comb lines on older interlaced TV / DVD rips</string>
+    <string name="cinema_picture_hdr_title">HDR &amp; Tone Mapping</string>
+    <string name="cinema_picture_refresh_rate">Match video refresh rate</string>
+    <string name="cinema_picture_refresh_rate_desc">Reduces 24fps film judder on multi-refresh displays</string>
+    <string name="cinema_picture_reset">Reset picture</string>
+
+    <string name="cinema_sound_title">Cinema Sound</string>
+    <string name="cinema_sound_tab_tracks">Tracks</string>
+    <string name="cinema_sound_tab_eq">EQ &amp; Cinema Audio</string>
+    <string name="cinema_sound_eq_preset">Sound preset</string>
+    <string name="cinema_sound_eq_bands">5-Band Equalizer</string>
+    <string name="cinema_sound_volume_boost">Volume boost</string>
+    <string name="cinema_sound_volume_boost_warning">High boost (+9 dB+) can clip loud scenes</string>
+    <string name="cinema_sound_clear_voice">Clear Voice (Dialogue boost)</string>
+    <string name="cinema_sound_clear_voice_desc">Lifts 1–4 kHz speech frequencies over background effects</string>
+    <string name="cinema_sound_night_mode">Night mode (Dynamic limiter)</string>
+    <string name="cinema_sound_night_mode_desc">Softens sudden explosions while keeping whispers clear</string>
+    <string name="cinema_sound_mono_downmix">Mono downmix</string>
+    <string name="cinema_sound_mono_downmix_desc">Combines left &amp; right channels for single-earbud listening</string>
+    <string name="cinema_sound_audio_delay">Audio sync delay (Bluetooth)</string>
+    <string name="cinema_sound_hardware_title">Audio Hardware Support</string>
+    <string name="cinema_sound_spatial_label">Spatial Audio</string>
+    <string name="cinema_sound_passthrough_label">HDMI / AVR Passthrough</string>
+    <string name="cinema_sound_reset">Reset sound</string>
+    <string name="player_picture_pill">Picture</string>
+
+    <!-- Phase 5 Watch Flow -->
+    <string name="filter_watch_later">Watch Later</string>
+    <string name="watch_flow_continue_watching">Continue Watching</string>
+    <string name="watch_flow_time_left">%1$s left</string>
+    <string name="watch_flow_add_watch_later">Add to Watch Later</string>
+    <string name="watch_flow_in_watch_later">In Watch Later</string>
+    <string name="watch_flow_mark_watched">Mark as watched</string>
+    <string name="watch_flow_reset_progress">Reset watch progress</string>
+
+    <string name="watch_flow_skip_intro">Skip Intro +%1$ds</string>
+    <string name="watch_flow_up_next_label">UP NEXT</string>
+    <string name="watch_flow_up_next_countdown">Playing in %1$ds</string>
+    <string name="watch_flow_up_next_play_now">Play now</string>
+    <string name="watch_flow_up_next_cancel">Cancel</string>
+
+    <string name="watch_flow_bookmarks_queue_title">Bookmarks &amp; Queue</string>
+    <string name="watch_flow_tab_bookmarks">Bookmarks &amp; Scenes</string>
+    <string name="watch_flow_tab_queue">Up Next Queue</string>
+    <string name="watch_flow_add_bookmark">Add bookmark here</string>
+    <string name="watch_flow_bookmark_placeholder">Label (e.g. Favorite scene, Quote)</string>
+    <string name="watch_flow_bookmark_saved">Bookmark saved at %1$s</string>
+    <string name="watch_flow_bookmarks_empty">No bookmarks saved for this video yet. Tap above to save the current scene.</string>
+    <string name="watch_flow_queue_empty">Single item playing. Open a folder, series, or playlist to build an Up Next queue.</string>
+    <string name="watch_flow_queue_now_playing">Now playing</string>
+
+    <string name="watch_flow_screenshot">Screenshot</string>
+    <string name="watch_flow_screenshot_saved">Frame saved to Pictures/ClearPlay</string>
+    <string name="watch_flow_screenshot_failed">Could not capture video frame</string>
+    <string name="watch_flow_screenshot_share">Share</string>
+    <string name="watch_flow_bookmark_quick">Bookmark</string>
+
+    <string name="settings_watch_flow_section">Watch Flow</string>
+    <string name="settings_auto_play_next">Auto-play next video / episode</string>
+    <string name="settings_auto_play_next_desc">Shows an Up Next countdown card near the end of playback</string>
+    <string name="settings_skip_intro_jump">Skip Intro jump length</string>
+    <string name="settings_watch_stats_title">Local Watch Stats</string>
+    <string name="settings_watch_stats_privacy">Stored 100% on your phone. Never uploaded or tracked.</string>
+    <string name="settings_stat_watch_time">Watch time</string>
+    <string name="settings_stat_started">Started</string>
+    <string name="settings_stat_completed">Completed</string>
+    <string name="settings_stat_bookmarks">Bookmarks</string>
+
+    <!-- Phase 6 Share Hub, Cast, Wi-Fi Transfer, Sync Watch, Export & Polish -->
+    <string name="share_hub_title">Share, Cast &amp; Sync</string>
+    <string name="share_hub_action">Share &amp; Cast</string>
+    <string name="share_hub_local_pledge">100% local network only. No cloud servers, no accounts, no tracking.</string>
+
+    <string name="cast_card_title">Cast &amp; TV Display</string>
+    <string name="cast_open_system">Open Wireless Cast</string>
+    <string name="cast_refresh">Refresh routes</string>
+
+    <string name="wifi_transfer_title">Wi-Fi Transfer &amp; TV Browser</string>
+    <string name="wifi_transfer_desc">Download, stream to any Smart TV browser, or upload videos from a computer on the same Wi-Fi.</string>
+    <string name="wifi_transfer_start">Start Wi-Fi server</string>
+    <string name="wifi_transfer_stop">Stop Wi-Fi server</string>
+    <string name="wifi_transfer_copy_url">Copy address</string>
+    <string name="wifi_transfer_copied">Wi-Fi address copied</string>
+
+    <string name="sync_watch_title">Sync Watch (Local Wi-Fi)</string>
+    <string name="sync_watch_desc">Watch the same local video in sync with friends on the same Wi-Fi — play, pause, and seek stay locked together.</string>
+    <string name="sync_watch_host">Host room</string>
+    <string name="sync_watch_scan">Scan nearby rooms</string>
+    <string name="sync_watch_join">Join room</string>
+    <string name="sync_watch_leave">Leave room</string>
+    <string name="sync_watch_host_hint">Host IP:Port (e.g. 192.168.1.42:8989)</string>
+    <string name="sync_watch_active_chip">SYNC • %1$s</string>
+
+    <string name="export_enhanced_title">Export enhanced copy</string>
+    <string name="export_enhanced_desc">Renders a new MP4 using your active Enhance &amp; Cinema Picture shader into Movies/ClearPlay. Honest upscale — never native 4K.</string>
+    <string name="export_enhanced_start">Export MP4</string>
+    <string name="export_enhanced_cancel">Cancel export</string>
+    <string name="export_enhanced_done">Saved enhanced copy to Movies/ClearPlay</string>
+
+    <string name="settings_language_section">Language</string>
+    <string name="settings_open_source_licences">Open-source licences</string>
+    <string name="licences_title">Open-Source Licences</string>
+    <string name="licences_subtitle">ClearPlay is 100% free and private — built with custom MIT shaders and Apache 2.0 AndroidX libraries.</string>
+</resources>
